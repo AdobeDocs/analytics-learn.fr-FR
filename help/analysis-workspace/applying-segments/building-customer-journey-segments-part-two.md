@@ -25,11 +25,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 677e5a22dab92be7ff021c8410525b9091975aef
 workflow-type: tm+mt
-source-wordcount: 2004
+source-wordcount: '2004'
 ht-degree: 0%
-
 ---
-
 # Création de segments de parcours client - deuxième partie
 
 Dans la deuxième partie, découvrez comment créer des segments d’intention de visite d’achat et de rétention pour comprendre le parcours d’achat des clients et clientes et personnaliser le contenu. Grâce à des signaux tels que les clics ou les connexions « Réservez maintenant », nous identifions l&#39;intention d&#39;achat et de conservation pour une analyse efficace et un marketing ciblé.
@@ -156,8 +154,8 @@ Une fois de plus, examinez votre Workspace de qualité des données sur les inte
 
 Ce document a été rédigé par :
 
-![Aaron Fossum &#x200B;](assets/aaron-headshot.png)
+![Aaron Fossum](assets/aaron-headshot.png)
 
-**Aaron Fossum**, directeur, Analytique numérique
+**Aaron Fossum**, Directeur, Analyses Numériques
 
 Adobe Analytics Champion
